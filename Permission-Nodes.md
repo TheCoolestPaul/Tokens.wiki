@@ -1,7 +1,7 @@
 # Recommend permissions everyone has:
 * _tokens.use permission to use /tokens_
 * _tokens.redeem permission to use /redeem_
-* _tokens.give permission to use /tokens gibe_
+* _tokens.give permission to use /tokens give_
 
 # Recommend permissions admins have:
 * _tokens.others permission to see other player's tokens_
