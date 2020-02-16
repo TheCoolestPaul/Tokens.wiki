@@ -4,11 +4,14 @@ Things like color, bold, underline, etc..
 
 ## Flags for most messages
 %sender% - Returns the name of the player that executed the command
+
 %target% - Returns the name of the player that was targeted in the command (Not always usable)
+
 %tokens% - Can return the sender's tokens, the target's tokens, or the tokens spent redeeming.
 
 ## Flags for mcMMO messages
 %skill_name% - Name of the skill redeemed for mcMMO.
+
 %skill_list% - List of all the mcMMO skills.
 
 ## Faction flags
