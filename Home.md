@@ -21,6 +21,8 @@ Tokens is a standalone rewards plugin that features multi-plugin support and MyS
 > [Factions](https://www.spigotmc.org/resources/factions.1900/), [Factions UUID](https://www.spigotmc.org/resources/factionsuuid.1035/), [SaberFactions](https://www.spigotmc.org/resources/saberfactions-1-8-1-16-the-complete-factions-solution.69771/)
 ### BOTH McMMO Versions
 > [mcMMO Classsic](https://www.spigotmc.org/resources/official-mcmmo-classic.2445/), [mcMMO Revived](https://www.spigotmc.org/resources/official-mcmmo-original-author-returns.64348/)
+### Any Economy that uses Vault
+> [Vault](https://www.spigotmc.org/resources/vault.34315/)
 ### CombatLogX
 > [CombatLogX](https://www.spigotmc.org/resources/combatlogx.31689/)
 ### PlaceHolderAPI
