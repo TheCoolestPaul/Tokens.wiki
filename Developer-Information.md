@@ -8,5 +8,5 @@ While I don't have any JavaDocs currently I am in the process of re-writing my c
 
 Hopefully in the near future this section can be filled in with examples.
 
-# Frequent builds:
+# Frequent builds
 I have Jenkins Builds available via CodeMC [HERE](https://ci.codemc.io/job/TheCoolestPaul/job/Tokens/).
