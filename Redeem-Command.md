@@ -8,9 +8,9 @@ Sub-command: `mcmmo`
 
 Aliases: `N/A`
 
-Usage: `/redeem mcmmo SKILL_NAME_HERE <tokens to redeem>`
+Usage: `/redeem mcmmo <SKILL_NAME_HERE> <tokens to redeem>`
 
-`SKILL_NAME_HERE` is ANY VALID McMMO skill
+`SKILL_NAME_HERE` is [ANY VALID McMMO skill](https://mcmmo.org/wiki/Main_Page#Skills).
 
 You can edit how many levels a Token is worth in the [config.yml](https://github.com/TheCoolestPaul/Tokens/blob/release/src/main/resources/config.yml) under the mcMMO section.
 # For Factions
