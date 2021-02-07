@@ -1,4 +1,3 @@
-# In General
 All redeem commands are used with the base command 
 
 Usage: `/redeem <sub-command> <sub-command usage>`
