@@ -5,7 +5,7 @@ For a while this wiki won't have much, but I'll be sure to add things as I go.
 # Reference area
 
 ### Plugin usage (WIP)
-### Command usage (WIP)
+### [Redeem Command Usage](https://github.com/TheCoolestPaul/Tokens/wiki/Redeem-Command)
 ### [Default Config.yml](https://github.com/TheCoolestPaul/Tokens/blob/release/src/main/resources/config.yml)
 ### [Default Messages.yml](https://github.com/TheCoolestPaul/Tokens/blob/release/src/main/resources/messages.yml)
 ### [Default Keys.yml](https://github.com/TheCoolestPaul/Tokens/blob/release/src/main/resources/keys.yml)
