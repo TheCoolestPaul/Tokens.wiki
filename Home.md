@@ -4,7 +4,6 @@ For a while this wiki won't have much, but I'll be sure to add things as I go.
 
 # Reference area
 
-### Plugin usage (WIP)
 ### [Redeem Command Usage](https://github.com/TheCoolestPaul/Tokens/wiki/Redeem-Command)
 ### [Default Config.yml](https://github.com/TheCoolestPaul/Tokens/blob/release/src/main/resources/config.yml)
 ### [Default Messages.yml](https://github.com/TheCoolestPaul/Tokens/blob/release/src/main/resources/messages.yml)
@@ -15,7 +14,7 @@ For a while this wiki won't have much, but I'll be sure to add things as I go.
 ***
 
 # Features
-Tokens is a standalone rewards plugin that features multi-plugin support and MySQL support without any other expansions or extra files. Tokens works right out of the box. Edit the very readable `config.yml` and be on your way to rewarding your players.
+Tokens is a standalone rewards plugin that features multi-plugin support and, MySQL support without any other expansions or extra files. Tokens works right out of the box. Edit the very readable `config.yml` and be on your way to rewarding your players. Tokens comes with multiple permissions and specific configuration settings so that the server owner can adjust to their specific wants from the plugin.
 
 ***
 
