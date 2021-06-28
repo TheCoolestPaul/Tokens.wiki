@@ -1,7 +1,7 @@
 So you wanna use Tokens' built in ShopGUI+ hooks?
 
 ***
-In the file `plugins/Tokens/config.yml`
+In the file `/plugins/Tokens/config.yml`
 set `ShopGuiPlus Enabled:` to `true`
 
 In the file `/plugins/ShopGUIPlus/config.yml`
